@@ -1,0 +1,14 @@
+# Compiled programs
+main
+tracker
+PERSONALEXPENSETRACKER
+*.exe
+*.o
+
+# Personal expense data
+expenses.csv
+temp.csv
+backup.csv
+
+# Editor settings
+.vscode/
