@@ -69,6 +69,25 @@ make
 9. Exit
 ```
 
+## Application Screenshots
+
+### Main Menu
+
+![Main Menu](screenshots/menu.png)
+
+### Expense Records
+
+![Expense Records](screenshots/expense-records.png)
+
+### Category-wise Spending Report
+
+![Category Report](screenshots/category-report.png)
+
+### Monthly Spending Report
+
+![Monthly Report](screenshots/monthly-report.png)
+
+
 ## Data Storage
 
 Expense records are stored locally in expenses.csv.
